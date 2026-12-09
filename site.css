@@ -14,16 +14,16 @@ a{color:var(--ac)}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .brand svg{width:32px;height:32px;flex:none}
 .menu{display:flex;gap:4px}
-.menu a{color:#40445a;text-decoration:none;font-size:14.5px;padding:8px 10px;border-radius:8px}
+.menu a{white-space:nowrap;color:#40445a;text-decoration:none;font-size:14.5px;padding:8px 10px;border-radius:8px}
 .menu a:hover{background:var(--soft)}
 .acts{display:flex;gap:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:600 15px var(--f);padding:12px 20px;min-height:44px;border-radius:10px;text-decoration:none;border:1.5px solid var(--ac);background:var(--ac);color:#fff;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:6px;font:600 15px var(--f);padding:12px 20px;min-height:44px;border-radius:10px;text-decoration:none;border:1.5px solid var(--ac);background:var(--ac);color:#fff;cursor:pointer;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(79,70,229,.28)}
 .btn.ghost{background:transparent;color:var(--ac)}
 .btn.dark{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
 .btn.sm{padding:8px 14px;font-size:14px;min-height:40px}
 .btn[hidden]{display:none}
-@media(max-width:920px){.menu{display:none}}
+@media(max-width:1060px){.menu{display:none}}
 @media(max-width:700px){.acts{display:none}}
 
 /* sections */
