@@ -1,8 +1,7 @@
 /* Simple Coding Solutions site script.
-   Fill these two in when ready; everything that needs them stays hidden/off until then. */
+   Fill this in when ready; analytics stays off until then. */
 var SCS = {
-  GA_ID: '',        // Google Analytics 4 measurement ID, e.g. 'G-XXXXXXXXXX'
-  BOOKING_URL: ''   // Calendly or Google booking page, e.g. 'https://calendly.com/yourname/15min'
+  GA_ID: ''         // Google Analytics 4 measurement ID, e.g. 'G-XXXXXXXXXX'
 };
 
 (function () {
@@ -19,14 +18,6 @@ var SCS = {
     gtag('config', SCS.GA_ID);
   }
   function track(name, params) { if (SCS.GA_ID) gtag('event', name, params || {}); }
-
-  // Booking buttons
-  document.querySelectorAll('[data-book]').forEach(function (a) {
-    if (SCS.BOOKING_URL) {
-      a.href = SCS.BOOKING_URL; a.target = '_blank'; a.rel = 'noopener'; a.hidden = false;
-      a.addEventListener('click', function () { track('book_call_click', { location: a.dataset.book }); });
-    }
-  });
 
   // Click tracking
   document.querySelectorAll('a[href^="tel:"]').forEach(function (a) {
