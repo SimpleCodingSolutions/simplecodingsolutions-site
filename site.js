@@ -54,7 +54,7 @@ var SCS = {
           f.scrollIntoView({ behavior: 'smooth', block: 'center' });
         })
         .catch(function () {
-          if (err) err.textContent = "That didn't go through. Please call or text (408) 832-7672, or email jonathan.simplecodingsolutions@outlook.com.";
+          if (err) err.textContent = "That didn't go through. Please call or text (408) 832-7672, or email jonathan@simplecodingsolutions.com.";
           btn.disabled = false; btn.textContent = label;
         });
     });
