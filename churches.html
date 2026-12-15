@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Church App for iPhone: Giving, Sermons &amp; Events | Simple Coding Solutions</title>
+<meta name="description" content="A church app with your name on it: one-tap giving with Apple Pay, recurring gifts, Sunday's sermon on demand, events, groups, prayer requests and push notifications. Works alongside Planning Center. Get free mockup screens of your church's app plus a one-page look at how 3 nearby churches reach people on mobile. Scottsdale, AZ.">
+<link rel="canonical" href="https://simplecodingsolutions.com/churches">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your church, in their pocket all week | Simple Coding Solutions">
+<meta property="og:description" content="See your church's own iPhone app before you spend a dollar: free mockup screens with your branding, plus a look at how 3 nearby churches reach people on mobile.">
+<meta property="og:url" content="https://simplecodingsolutions.com/churches">
+<meta property="og:image" content="https://i.ibb.co/xKw00drW/80447025-1413-40-D6-A312-27-A917-C749-C4.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'%3E%3Crect width='72' height='72' rx='16' fill='%231a1a2e'/%3E%3Crect x='24' y='12' width='24' height='48' rx='6' fill='none' stroke='%23818cf8' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/site.css">
+<style>
+.phone{justify-self:end;width:min(100%,300px);aspect-ratio:9/18.5;border-radius:42px;background:#08061c;border:10px solid #221d52;box-shadow:0 30px 70px rgba(0,0,0,.5);padding:18px 14px;display:flex;flex-direction:column;gap:10px;color:#1a1a2e}
+.phone .scr{background:#fff;border-radius:22px;flex:1;padding:16px 14px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.phone .bar{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:16px}
+.phone .bar span{font-size:11px;font-weight:700;color:#fff;background:var(--ac);padding:3px 8px;border-radius:999px}
+.phone .rw{background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;border-radius:14px;padding:12px}
+.phone .rw small{display:block;opacity:.85;font-size:11px}.phone .rw b{font-size:17px;display:block;margin-top:2px}
+.phone .rw .play{display:inline-block;margin-top:8px;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:700}
+.phone .it{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:12px;padding:9px 10px;font-size:13px}
+.phone .it b{display:block;font-size:13.5px}.phone .it small{color:var(--mute)}
+.phone .it em{font-style:normal;font-weight:700;background:var(--acbg);color:var(--ac);border-radius:8px;padding:4px 8px;font-size:12px}
+.phone .pay{margin-top:auto;background:#000;color:#fff;border-radius:12px;text-align:center;font-weight:600;padding:11px;font-size:14px}
+.phone .push{background:rgba(255,255,255,.92);border-radius:14px;padding:9px 11px;font-size:12px}
+.phone .push b{display:block;font-size:12.5px}
+@media(max-width:820px){.phone{justify-self:start;width:min(100%,280px);aspect-ratio:auto}}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:880px;margin:0 auto}
+@media(max-width:700px){.vs{grid-template-columns:1fr}}
+.vs ul{margin:12px 0 0;padding-left:20px;color:var(--mute);font-size:15px}.vs li{margin:6px 0}
+.vs .card.us{border:2px solid var(--ac)}
+.pf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.pf .card p.prob{margin:0 0 10px;color:var(--mute);font-size:15px}
+.pf .card p.fix{margin:0;font-size:15px}
+.pf .card p.fix b{color:var(--ac)}
+.checks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:15px}
+.checks li i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:var(--acbg);color:var(--ac);display:grid;place-items:center;font-weight:800;font-size:13px}
+.sc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+@media(max-width:860px){.sc .wrap{grid-template-columns:1fr}}
+.sc h2{text-align:left}.sc .lede{text-align:left;margin:0 0 22px}
+.give .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+@media(max-width:860px){.give .wrap{grid-template-columns:1fr}}
+.give h2,.give .eyebrow{text-align:left}.give .lede{text-align:left;margin:0 0 18px}
+.give ul{margin:0;padding-left:20px;font-size:15.5px}.give li{margin:8px 0}
+.gcard{background:#fff;color:#1a1a2e;border:1px solid var(--line);border-radius:18px;padding:22px;max-width:360px;justify-self:center;width:100%;box-shadow:0 20px 50px rgba(26,26,46,.12)}
+.gcard .amt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.gcard .amt span{border:1px solid var(--line);border-radius:10px;text-align:center;padding:10px 0;font-weight:700}
+.gcard .amt span.on{border:2px solid var(--ac);color:var(--ac);background:var(--acbg)}
+.gcard .fund{display:flex;justify-content:space-between;font-size:14px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.gcard .fund small{color:var(--mute)}
+.gcard .pay{background:#000;color:#fff;border-radius:12px;text-align:center;font-weight:600;padding:12px;margin-top:12px}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Simple Coding Solutions home"><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#1a1a2e"/><rect x="23" y="11" width="26" height="50" rx="7" fill="none" stroke="#818cf8" stroke-width="4"/><path d="M33 31l-5 5 5 5M39 31l5 5-5 5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Simple Coding Solutions</span></a>
+  <nav class="menu" aria-label="Main"><a href="#mockup">Free Mockup</a><a href="#giving">Giving</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="/">All services</a></nav>
+  <div class="acts"><a class="btn ghost sm" href="tel:+14088327672">📞 Call</a><a class="btn sm" href="#mockup">Get Free Mockup</a></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="pin">⛪ For churches</span>
+    <h1>Your church in their pocket, <em>all week long.</em></h1>
+    <p class="sub">Most of your people aren't in the building every Sunday, but their phone is with them every day. I build iPhone apps with your church's name on them, so giving takes a tap, a missed Sunday is easy to catch up on, and this week's events are one tap away.</p>
+    <div class="row"><a class="btn" href="#mockup">See your church's app for free →</a><a class="btn dark" href="#features">See what's included</a></div>
+    <div class="stats"><div><b>Free</b><span>App mockup + 3-church look</span></div><div><b>Yours</b><span>Your name, your account, no lock-in</span></div><div><b>45 days</b><span>To the App Store, guaranteed</span></div></div>
+  </div>
+  <div class="phone" role="img" aria-label="Example of a church app with this week's sermon, events, prayer requests and a Give button with Apple Pay">
+    <div class="push"><b>🔔 Your Church</b>Serve team: 3 spots left for Sunday's kids check-in.</div>
+    <div class="scr">
+      <div class="bar">Your Church <span>Give</span></div>
+      <div class="rw"><small>This Sunday's message</small><b>Part 3: Rooted</b><span class="play">▶ Watch or listen</span></div>
+      <div class="it"><div><b>This week</b><small>Wed night groups · Sat outreach</small></div><em>RSVP</em></div>
+      <div class="it"><div><b>Prayer requests</b><small>Share one, or pray for others</small></div><em>Pray</em></div>
+      <div class="it"><div><b>New here?</b><small>Plan your first visit</small></div><em>Start</em></div>
+      <div class="pay">Give with Apple Pay</div>
+    </div>
+  </div>
+</div></section>
+<p class="note" style="text-align:center;margin:10px 0 0">Illustration of the kind of app I build. Your app uses your church's name, branding, ministries and campuses.</p>
+
+<section class="alt"><div class="wrap">
+  <span class="eyebrow">THE PROBLEMS AN APP SOLVES</span>
+  <h2>Sunday is one day. <em>Your church is the other six too.</em></h2>
+  <p class="lede">An app doesn't replace anything you already do. It closes the gaps between Sundays.</p>
+  <div class="pf">
+    <div class="card"><div class="ico">💳</div><h3>Giving when they're not in the room</h3><p class="prob">Fewer people carry cash or checks, and a family that misses a Sunday often misses that week's gift too.</p><p class="fix"><b>The fix:</b> a Give button on their home screen, Apple Pay with Face ID, and recurring gifts they set once.</p></div>
+    <div class="card"><div class="ico">▶️</div><h3>Missed Sundays</h3><p class="prob">Travel, kids' sports and sick days happen, and once someone falls out of rhythm it's easy to drift.</p><p class="fix"><b>The fix:</b> this Sunday's message on their phone, video or audio, plus a gentle reminder when it's posted.</p></div>
+    <div class="card"><div class="ico">🔔</div><h3>Announcements nobody sees</h3><p class="prob">Bulletins get left in the pew, and church emails land beside everything else in a crowded inbox.</p><p class="fix"><b>The fix:</b> push notifications that reach their lock screen: a serve-team need, a weather closing, a prayer night.</p></div>
+    <div class="card"><div class="ico">👋</div><h3>First-time guests who don't come back</h3><p class="prob">A visitor fills out a card, gets an email, and the next step is up to them.</p><p class="fix"><b>The fix:</b> a "New here?" path that works from a QR code on any phone on their first Sunday, then lives in the app once they're regulars.</p></div>
+    <div class="card"><div class="ico">🏷️</div><h3>An app with someone else's name</h3><p class="prob">With a shared app, people download a software company's app and then search for your church inside it.</p><p class="fix"><b>The fix:</b> your name and icon on their home screen, and only your church inside.</p></div>
+    <div class="card"><div class="ico">🔐</div><h3>Locked into a platform</h3><p class="prob">Some church app platforms tie you to long contracts, and the app can stay with the vendor if you ever leave.</p><p class="fix"><b>The fix:</b> the app and the Apple account are in your church's name from day one. No lock-in.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">SHARED APP VS YOUR OWN</span>
+  <h2>Keep Planning Center. <em>Give your people your own front door.</em></h2>
+  <p class="lede">Church Center is a solid tool for your staff and members. Your own app puts your church's name and icon on the home screen and links to what you already use.</p>
+  <div class="vs">
+    <div class="card"><h3>A shared app</h3><ul><li>Downloaded under the software company's name</li><li>People search for your church inside it</li><li>Same look as every other church using it</li><li>Built around the platform's features, not your ministries</li></ul></div>
+    <div class="card us"><h3>Your church's own app</h3><ul><li>Your name and icon on the App Store and home screen</li><li>Opens straight to your church</li><li>Your branding, ministries and campuses</li><li>Still links to your Planning Center groups, events and registrations</li></ul></div>
+  </div>
+</div></section>
+
+<section id="mockup" class="sc alt"><div class="wrap">
+  <div>
+    <span class="eyebrow" style="text-align:left">FREE APP MOCKUP + 3-CHURCH LOOK</span>
+    <h2>See your church's app <em>before you spend a dollar.</em></h2>
+    <p class="lede">Within 2 business days I'll send you 3 iPhone screens of what your church's app could look like, with your name, your colors and your real ministries. With them comes a one-page look at how you and three churches near you reach people on mobile. Free, no call needed, and yours to keep either way.</p>
+    <ul class="checks">
+      <li><i>1</i>A branded app on the App Store, under your church's own name and icon</li>
+      <li><i>2</i>Giving on a phone with Apple Pay</li>
+      <li><i>3</i>A recurring giving option</li>
+      <li><i>4</i>Recent sermons easy to find on mobile</li>
+      <li><i>5</i>A clear "plan a visit" path for guests</li>
+      <li><i>6</i>Events and groups you can sign up for on a phone</li>
+    </ul>
+    <p class="note">Every item is checked by hand on public pages. Anything I can't confirm is marked as not found, never guessed. A shared app such as Church Center counts for giving, events and groups, but not as a branded app.</p>
+  </div>
+  <form class="lead" action="https://formspree.io/f/mpqeqgkr" method="POST" data-form="church-mockup">
+    <div class="fields">
+      <input type="hidden" name="_subject" value="Church app mockup request (churches page)">
+      <input type="hidden" name="source" value="churches page · mockup + 3-church look">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <div class="f2"><div><label for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" required></div>
+      <div><label for="c-role">Your role <small>(optional)</small></label><input id="c-role" name="role" placeholder="Lead pastor, communications…"></div></div>
+      <div class="f2"><div><label for="c-church">Church</label><input id="c-church" name="church" required></div>
+      <div><label for="c-web">Website</label><input id="c-web" name="website" inputmode="url" placeholder="yourchurch.org"></div></div>
+      <div class="f2"><div><label for="c-email">Email</label><input id="c-email" type="email" name="email" autocomplete="email" required></div>
+      <div><label for="c-phone">Phone <small>(optional)</small></label><input id="c-phone" type="tel" name="phone" autocomplete="tel"></div></div>
+      <div class="f2"><div><label for="c-size">Weekend attendance</label><select id="c-size" name="attendance"><option>Under 100</option><option>100–250</option><option selected>250–750</option><option>750–2,000</option><option>2,000+</option></select></div>
+      <div><label for="c-give">Giving platform today</label><select id="c-give" name="giving_platform"><option selected>Planning Center Giving</option><option>Tithe.ly</option><option>Pushpay</option><option>Subsplash</option><option>Other</option><option>Not sure</option></select></div></div>
+      <label for="c-msg">Anything else? <small>(optional: campuses, ministries to feature, or "send me a quote")</small></label><textarea id="c-msg" name="message" rows="3"></textarea>
+      <button class="btn" type="submit">Send me my free mockup →</button>
+      <p class="fine">No cost, no obligation. I'll email the screens and the 3-church look within 2 business days.</p>
+      <div class="err" role="alert"></div>
+    </div>
+    <div class="thanks" role="status"><div class="ok">✓</div><b>Request received!</b><p>Your app mockup and 3-church look will land in your inbox within 2 business days. Questions before then? Call or text (408) 832-7672.</p></div>
+  </form>
+</div></section>
+
+<section id="giving" class="give"><div class="wrap">
+  <div>
+    <span class="eyebrow">GIVING</span>
+    <h2>Generosity in <em>one tap.</em></h2>
+    <p class="lede">Giving should be as easy as anything else people do on their phone, and it should work the same way on a Sunday morning as on a Tuesday night.</p>
+    <ul>
+      <li><b>Apple Pay with Face ID:</b> no card number to type, no account to create.</li>
+      <li><b>Recurring gifts:</b> weekly, every other week or monthly, set once.</li>
+      <li><b>Funds you choose:</b> general, missions, building, benevolence.</li>
+      <li><b>Keep your giving platform:</b> Planning Center Giving, Tithe.ly and others keep your records and statements where they are now.</li>
+      <li><b>No App Store cut:</b> Apple doesn't take a commission on donations to a nonprofit.</li>
+    </ul>
+    <p class="note">Apple's rules: to take gifts inside the app with Apple Pay, your church registers as an approved nonprofit with Apple (it's free, and I'll walk you through it). Until then, the Give button opens your current giving page in one tap.</p>
+  </div>
+  <div class="gcard" role="img" aria-label="Example giving screen with preset amounts, fund selection, recurring option and an Apple Pay button">
+    <b style="font-size:18px">Give to Your Church</b>
+    <div class="amt"><span>$25</span><span class="on">$50</span><span>$100</span></div>
+    <div class="fund"><span>Fund</span><small>General ›</small></div>
+    <div class="fund"><span>Frequency</span><small>Every week ›</small></div>
+    <div class="pay">Give with Apple Pay</div>
+  </div>
+</div></section>
+
+<section id="features" class="dark"><div class="wrap">
+  <span class="eyebrow">WHAT YOU GET</span>
+  <h2>Everything your church does, <em>one tap away.</em></h2>
+  <p class="lede">Built natively for iPhone, under your church's name on the App Store.</p>
+  <div class="grid">
+    <div class="card"><div class="ico">💳</div><h3>Giving</h3><p>One-tap and recurring gifts with Apple Pay, to the funds you choose.</p></div>
+    <div class="card"><div class="ico">▶️</div><h3>Sermons &amp; series</h3><p>Video and audio from your YouTube, Vimeo or podcast feed, organized by series, plus your livestream.</p></div>
+    <div class="card"><div class="ico">📅</div><h3>Events, groups &amp; campuses</h3><p>This week at a glance for each campus, with sign-ups linked to the Planning Center pages you already use.</p></div>
+    <div class="card"><div class="ico">🙏</div><h3>Prayer requests</h3><p>A simple way to share a request with your prayer team, privately or with the church.</p></div>
+    <div class="card"><div class="ico">🔔</div><h3>Push notifications</h3><p>Reach people on their lock screen for serve needs, closings and new sermons. You decide what goes out.</p></div>
+    <div class="card"><div class="ico">👋</div><h3>New here?</h3><p>Plan a visit, service times, kids' info and directions, plus a QR code and web link for guests who haven't downloaded the app yet.</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <span class="eyebrow">HOW IT WORKS</span>
+  <h2>From mockup to <em>App Store.</em></h2>
+  <p class="lede">A clear price before any money changes hands, and working progress at every milestone.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">
+    <div class="card"><span class="num">01</span><h3>Free mockup &amp; 3-church look</h3><p>See screens of your church's own app, and how you compare with 3 nearby churches on mobile.</p></div>
+    <div class="card"><span class="num">02</span><h3>Quote &amp; fixed price</h3><p>We map the features and tools you use. You get one clear price, then set up your church's Apple Developer account and add me to it.</p></div>
+    <div class="card"><span class="num">03</span><h3>Build &amp; test</h3><p>Submitted to the App Store within 45 days of getting your logo and content links, with check-ins at every milestone.</p></div>
+    <div class="card"><span class="num">04</span><h3>Launch &amp; support</h3><p>I handle App Store submission and give you a launch-Sunday announcement to show your church how to download it. The first month of support is free.</p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <span class="eyebrow">WHO BUILDS IT</span>
+  <h2>One experienced developer. <em>No agency markup.</em></h2>
+  <div class="grid" style="max-width:880px;margin:0 auto;align-items:center">
+    <div class="photo" style="justify-self:center;max-width:260px"><img src="https://i.ibb.co/xKw00drW/80447025-1413-40-D6-A312-27-A917-C749-C4.jpg" alt="Jonathan Ansumana" width="260" height="347" loading="lazy"></div>
+    <div><p style="font-size:17px;margin:0 0 12px">I'm Jonathan Ansumana, an iOS developer based in Scottsdale. I spent six years building production iOS apps at Infosys and Bridgeview, and I've built and launched three apps of my own on the App Store: Grwnded, Weening and M8.</p>
+    <p style="color:var(--mute);margin:0 0 18px">You work directly with me from the first email to launch Sunday.</p>
+    <a class="more" href="/#work" style="font-weight:600;text-decoration:none">See my apps →</a></div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap price">
+  <span class="eyebrow">PRICING</span>
+  <h2>Priced for your church. <em>Quoted by email.</em></h2>
+  <p class="lede" style="margin-bottom:20px">Your own branded iPhone app with giving, sermons, events and push notifications.</p>
+  <div class="card">
+    <span class="eyebrow" style="margin:0">CLEAR WRITTEN QUOTE</span>
+    <div class="big">Let's talk</div>
+    <p>Every church is different: your size, campuses, giving platform and the features you want. Send me a few details with the form and I'll email you one clear, written price before any money changes hands.</p>
+    <ul><li>No fees on gifts from me</li><li>No lock-in: you own the app and every account</li><li>Your own Apple Developer account, in your church's name</li><li>Published under your church's name</li><li>App Store submission handled end-to-end</li><li><b>In the App Store within 45 days of getting your logo and content links, or your setup payment back</b></li></ul>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn" href="#mockup">Get your free mockup and a quote →</a></div>
+  </div>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Church <em>questions.</em></h2>
+  <div class="faq">
+    <details><summary>What does a church app cost?</summary><p>It depends on your campuses, your giving platform and the features you want, so I quote each church individually. Send me a few details with the form and I'll email you one clear, written price before any money changes hands.</p></details>
+    <details><summary>Can people give inside the app?</summary><p>Yes. Apple allows approved nonprofits to take gifts inside their own app as long as Apple Pay is offered, and it takes no commission on those gifts. Your church registers with Apple as a nonprofit (free), and I walk you through it. Until that's approved, the Give button opens your current giving page in one tap, which Apple also allows.</p></details>
+    <details><summary>We already use Church Center. Why our own app?</summary><p>Keep it. Church Center is a good tool, and your staff can keep running groups, events and registrations there. What it can't give you is your own name and icon on people's home screens: members download Planning Center's app and then find your church inside it. Your own app opens straight to your church and links to your Church Center pages.</p></details>
+    <details><summary>Do we have to leave Planning Center, Tithe.ly or our giving platform?</summary><p>No. Your app works alongside the tools your staff already use. Groups, events and registrations can link to your existing Planning Center pages, and your giving records and year-end statements stay where they are.</p></details>
+    <details><summary>How long does it take?</summary><p>Your app is submitted to the App Store within 45 days of me receiving your logo and content links (sermon feed, giving page, events), or your setup payment comes back. Apple usually reviews apps within a day or two.</p></details>
+    <details><summary>Who owns the app?</summary><p>Your church does. You create your church's Apple Developer account and add me as a developer. The app is published under your church's name, every account is in your name, and you can remove my access at any time. No long-term platform contract and no lock-in: if we stop working together, the app stays yours.</p></details>
+    <details><summary>What does Apple charge?</summary><p>The Apple Developer Program is normally $99 a year, but Apple offers a fee waiver to qualifying nonprofit organizations that publish free apps. You'll need your EIN and a free D-U-N-S number; I'll send you a step-by-step guide.</p></details>
+    <details><summary>Who keeps the content up to date?</summary><p>Sermons and events update on their own from the feeds and pages you already maintain, so your staff doesn't get another system to manage.</p></details>
+    <details><summary>What about members with Android phones?</summary><p>I build for iPhone. Members on Android aren't left out: giving, sermons, events and the guest path all have web pages that work on any phone, and I'll make sure each one is easy to reach from your website. If you want an Android app too, mention it in the form and I'll tell you the options.</p></details>
+    <details><summary>Are the mockup and 3-church look really free?</summary><p>Yes. You get 3 mockup screens of your church's app and a one-page look at 3 nearby churches, yours to keep whether or not we ever work together. Your logo and photos are used only in your private mockup.</p></details>
+  </div>
+  <div style="text-align:center;margin-top:34px"><a class="btn" href="#mockup">See your church's app for free →</a> <a class="btn ghost" href="tel:+14088327672">Call (408) 832-7672</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b>Simple Coding Solutions</b>Custom iPhone apps for churches, restaurant groups and businesses, by Jonathan Ansumana. Scottsdale, AZ.</div>
+  <div><b>Contact</b><a href="tel:+14088327672">(408) 832-7672</a><a href="mailto:jonathan@simplecodingsolutions.com">jonathan@simplecodingsolutions.com</a></div>
+  <div><b>More</b><a href="/">All services</a><a href="/restaurants">For restaurants</a><a href="/#work">Published apps</a><a href="https://www.linkedin.com/in/jonathan-ansumana" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="legal">© <span data-year>2026</span> Simple Coding Solutions LLC. App Store and Apple Pay are trademarks of Apple Inc. Planning Center, Church Center, Tithe.ly, Pushpay and Subsplash are trademarks of their owners.</div>
+</div></footer>
+
+<div class="mbar"><a class="btn ghost" href="tel:+14088327672">📞 Call</a><a class="btn" href="#mockup">Free Mockup</a></div>
+<script src="/site.js"></script>
+<script src="https://code.tidio.co/gmimtewj5nzjqxkusujesstd3apse0kn.js" async></script>
+</body>
+</html>
