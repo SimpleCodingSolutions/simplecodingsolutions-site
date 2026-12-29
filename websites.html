@@ -46,13 +46,26 @@
 @media(max-width:760px){.care{grid-template-columns:1fr}}
 .care .amt{font-size:34px;font-weight:800;letter-spacing:-.02em}
 .care ul{margin:0;padding-left:20px;color:var(--mute);font-size:15px}.care li{margin:5px 0}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.site{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.site:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(26,26,46,.12)}
+.site .bar{background:#efeef8;padding:8px 12px;display:flex;gap:5px;align-items:center}
+.site .bar i{width:8px;height:8px;border-radius:50%;background:#d4d2ea;display:block}
+.site .bar span{margin-left:6px;flex:1;background:#fff;border-radius:6px;font-size:11.5px;color:var(--mute);padding:3px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site .shot{padding:22px 20px;color:#fff;min-height:96px;display:flex;flex-direction:column;justify-content:flex-end}
+.site .shot b{font-size:20px;line-height:1.2}.site .shot small{opacity:.85;font-size:12.5px;margin-top:3px}
+.site .body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.site .body p{margin:0;font-size:14.5px;color:var(--mute)}
+.site .tags{display:flex;flex-wrap:wrap;gap:6px}
+.site .tags span{font-size:12px;font-weight:600;background:var(--acbg);color:var(--ac);border-radius:999px;padding:3px 9px}
+.site .go{margin-top:auto;font-weight:700;font-size:14px;color:var(--ac)}
 .pnote{text-align:center;color:var(--mute);font-size:14px;margin:22px auto 0;max-width:680px}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="/" aria-label="Simple Coding Solutions home"><svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#1a1a2e"/><rect x="23" y="11" width="26" height="50" rx="7" fill="none" stroke="#818cf8" stroke-width="4"/><path d="M33 31l-5 5 5 5M39 31l5 5-5 5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Simple Coding Solutions</span></a>
-  <nav class="menu" aria-label="Main"><a href="#pricing">Pricing</a><a href="#included">What's included</a><a href="#process">How it works</a><a href="#faq">FAQ</a><a href="/">iPhone apps</a></nav>
+  <nav class="menu" aria-label="Main"><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#included">What's included</a><a href="#process">How it works</a><a href="#faq">FAQ</a><a href="/">iPhone apps</a></nav>
   <div class="acts"><a class="btn ghost sm" href="tel:+14088327672">📞 Call</a><a class="btn sm" href="#contact">Get a Free Quote</a></div>
 </div></header>
 
@@ -110,6 +123,19 @@
   </div>
 
   <p class="pnote"><b>Churches:</b> a site with sermons, events, online giving and your livestream is $499, with hosting and care from $29/month. Want an app too? <a href="/churches">See church apps →</a></p>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <span class="eyebrow">RECENT WORK</span>
+  <h2>Sites I've <em>built.</em></h2>
+  <p class="lede">A few websites I've designed and launched for real businesses. Click any of them to see it live.</p>
+  <div class="work">
+    <a class="site" href="https://africanpalace.net/" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>africanpalace.net</span></div><div class="shot" style="background:linear-gradient(135deg,#7c2d12,#d97706)"><b>African Palace Bar &amp; Grill</b><small>Restaurant · Florissant, MO</small></div><div class="body"><p>West African, Caribbean and American restaurant with nightlife and catering. The site has the full menu, a food gallery, DJ nights, hours and online ordering.</p><div class="tags"><span>Restaurant</span><span>Menu</span><span>Online ordering</span></div><span class="go">Visit site ↗</span></div></a>
+    <a class="site" href="https://calabashstl.com/" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>calabashstl.com</span></div><div class="shot" style="background:linear-gradient(135deg,#1c1917,#78350f)"><b>Calabash Cigar Lounge</b><small>Cigar lounge · Florissant, MO</small></div><div class="body"><p>Premium cigar lounge with sections for the humidor selection, memberships, golf simulator, events and careers, plus a 21+ age check.</p><div class="tags"><span>Hospitality</span><span>Memberships</span><span>Events</span></div><span class="go">Visit site ↗</span></div></a>
+    <a class="site" href="https://www.ipv4depot.com/" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>ipv4depot.com</span></div><div class="shot" style="background:linear-gradient(135deg,#0f172a,#2563eb)"><b>IPv4 Depot</b><small>IPv4 address broker · Miami, FL</small></div><div class="body"><p>Site for an ARIN Qualified Facilitator that brokers IPv4 address blocks, covering transfers, escrow, blacklist screening, pricing packages, an FAQ and a contact form.</p><div class="tags"><span>B2B</span><span>Services</span><span>Lead generation</span></div><span class="go">Visit site ↗</span></div></a>
+    <a class="site" href="https://www.ipv4depotusa.com/" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>ipv4depotusa.com</span></div><div class="shot" style="background:linear-gradient(135deg,#1e3a8a,#0891b2)"><b>IPv4 Depot USA</b><small>Quote and sales site · Miami, FL</small></div><div class="body"><p>A focused sales site for buying, selling or leasing IPv4 blocks, with a how-it-works process, quote request form, reputation screening and FAQ.</p><div class="tags"><span>B2B</span><span>Landing page</span><span>Quote form</span></div><span class="go">Visit site ↗</span></div></a>
+    <a class="site" href="https://simplecodingsolutions.com/" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>simplecodingsolutions.com</span></div><div class="shot" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)"><b>Simple Coding Solutions</b><small>This site · Scottsdale, AZ</small></div><div class="body"><p>My own site, with landing pages for restaurants, churches and Mexico, quote forms, and fast, hand-built pages that work great on phones.</p><div class="tags"><span>Portfolio</span><span>Landing pages</span><span>Spanish page</span></div><span class="go">Visit site ↗</span></div></a>
+  </div>
 </div></section>
 
 <section id="included"><div class="wrap">
